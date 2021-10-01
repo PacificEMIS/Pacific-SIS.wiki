@@ -1,19 +1,19 @@
-# School
+## School
 
 [Add a new school](https://github.com/PacificEMIS/Pacific-SIS/wiki/Add-a-new-school)
 
-# Staff
+## Staff
 
-# Students
+## Students
 
-# Course
+## Course
 
-# Scheduling
+## Scheduling
 
-# Attendance
+## Attendance
 
-# Grades
+## Grades
 
-# Reports
+## Reports
 
 # Tools
