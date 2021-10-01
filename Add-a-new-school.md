@@ -1,0 +1,1 @@
+To add a new school, click on the + sign on the upper left hand corner and select school.
